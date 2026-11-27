@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FridayCheck — Real Black Friday deals, checked today</title>
+<meta name="description" content="31 real Black Friday 2026 deals, each checked at its store on 27 Nov 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">Black Friday 2026 &middot; checked today</p>
+    <h1>Friday<span>Check</span></h1>
+    <p class="tag">Real deals, checked at the store — with an honest verdict on each one. No inflated anchors, no filler.</p>
+    <p class="stats" id="stats"></p>
+    <p class="checked" id="checked-note"></p>
+  </div>
+</header>
+
+<section class="controls wrap" aria-label="Find a deal">
+  <label class="search">
+    <span>Search</span>
+    <input id="search" type="search" placeholder="Try &ldquo;AirPods&rdquo;, &ldquo;Dyson&rdquo;, &ldquo;LEGO&rdquo;&hellip;" autocomplete="off">
+  </label>
+  <div class="cats" id="cats" role="group" aria-label="Category"></div>
+  <div class="selects">
+    <label>Store
+      <select id="store"></select>
+    </label>
+    <label>Min. discount
+      <select id="mindisc">
+        <option value="0">Any discount</option>
+        <option value="25">25% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort"></select>
+    </label>
+  </div>
+  <p class="count" id="count" aria-live="polite"></p>
+</section>
+
+<main class="wrap">
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden>No deals match that search. Try a different word, store or discount.</p>
+
+  <section class="compare" id="compare" aria-label="Same deal, compared across stores">
+    <h2>Same deal, compared</h2>
+    <p class="section-intro">Where a product is on sale at more than one store, here is the honest comparison — cheapest price wins, and a tie means buy wherever you already shop.</p>
+    <div id="compare-body"></div>
+  </section>
+
+  <section class="method" aria-label="How we check">
+    <h2>How we check</h2>
+    <ol>
+      <li><strong>Find it live.</strong> Every deal was found in the store&rsquo;s own Black Friday sale or in a deals roundup that names the store, on 27 Nov 2026.</li>
+      <li><strong>Check the two prices.</strong> Sale price and regular price must both come from the store or the source — and the discount on the card has to match them.</li>
+      <li><strong>Call it honestly.</strong> A lowest-ever price earns <em>New low</em>. A list price that looks raised to flatter the discount gets flagged, not praised.</li>
+      <li><strong>Link it.</strong> Every card links to the product at its store, so you can verify the price before you pay.</li>
+    </ol>
+    <p class="fine">Prices move during Black Friday week and stock runs out. If a link shows a different price, the store has moved on — trust the store, not this page. FridayCheck is an independent guide, not affiliated with Amazon, Best Buy, Target or Walmart.</p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>FridayCheck &middot; Black Friday 2026 &middot; 31 deals from Amazon, Best Buy, Target and Walmart, checked 27 Nov 2026. Sources: Best Buy Black Friday release, Target.com live listings, 9to5Toys, Mashable, Tom&rsquo;s Guide, Yahoo Shopping and ComicBook deal roundups.</p>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
